@@ -9,10 +9,7 @@ This function is basicly the constructor of the Controller class. It makes the c
 ### parameters:
 
 **javafx.stage.Stage stage**
-
 This gives the Stage so the controller is stage aware and can change any property of the stage.
 
-
 **java.util.HashMap HashMap<String,Object> globalProps** (optional)
-
 This gives you the ability to pass any object along with the stage.
