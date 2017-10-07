@@ -22,3 +22,11 @@ This gives you the ability to pass any object along with the stage.
 
 ## nextScene
 
+sets the Stage to the next scene and makes sure that the 
+
+### parameters
+
+**String location**
+
+insert a path relative to the path of another Controller to get to that scene
+
